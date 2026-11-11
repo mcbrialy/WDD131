@@ -10,24 +10,18 @@ document.querySelector('#rollButton').addEventListener("click", event => {
         }
         //image.src = "assets/die_rolling.gif";
     })
-    // Change the value each die lands on randomly 
-        // Changing the src image
-
+    
     setTimeout(() => {
         // run what is in here after x milliseconds
         images.forEach(image => {
             if(isDieUnlocked(image)) {
+                // Change the value each die lands on randomly 
                 const randomNumber = Math.floor(Math.random() * 6) + 1;
+                // Changing the src image
                 image.src = `assets/white_dice_${randomNumber}.gif`;
-            }
-        // switch the src to the die_rolling.gif animation
-            // set the images to a random die
-            // console.log(Math.floor(Math.random() * 6) + 1);
-
-            
+            }            
         });
     }, 1000);
-    
 });
 
 // If dice is selected, don't re-roll
