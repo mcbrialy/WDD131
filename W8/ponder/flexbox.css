@@ -48,7 +48,7 @@ margin-top: 50px;
 
     }
     .gallery-container .media-card {
-        flex-basis: 500px;
+        max-width: 50%;
         align-content: center;
     }
 }
