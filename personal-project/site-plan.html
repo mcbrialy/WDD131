@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en-us">
+	<head>
+		<meta charset="utf-8" />
+		<title>Site Plan</title>
+		<link type="text/css" rel="stylesheet" href="styles/site-plan.css" />
+	</head>
+
+	<body>
+		<header>
+			<h1>Crochet Tracker Project Plan</h1>
+			<h2>Alyssa McBride</h2>
+			<h2>WDD 131.01</h2>
+			<!-- In the header above, add the name or your site, your name and class number. For example if you are in section 3 you would put WDD 131.03 -->
+		</header>
+		<main>
+			
+			<hr />
+			<h2>Overview</h2>
+			<h3>Purpose</h3>
+			<p>Displays a list of crochet projects you've completed or want to complete in the future.</p>
+			<!-- change this -->
+
+			<h3>Audience</h3>
+			<p>People who crochet</p>
+			<!-- change this -->
+
+			<h3>Dynamic elements</h3>
+			<ul>
+                <li>Project Filtering - filters crochet projects by type (Amigurumi, Tunisian, Traditional, etc.)</li>
+                <li>Search - search bar allows for finding projects by name</li>
+                <li>Completion Tracker - mark projects as "In Progress" or "Complete"</li>
+                <li>Favorite Projects - save projects you want to do by marking them as favorites</li>
+            </ul>
+			<!-- change this -->
+
+			<hr />
+			<h2>Branding</h2>
+			<h3>Website Logo</h3>
+			<!-- Replace this with some sort of logo for your site.  A logo can be as simple as the name of your site in a nice font :) -->
+			<img src="images/logo_100x100.png" alt="Logo image" />
+			<hr />
+			<h2>Style Guide</h2>
+
+			<h3>Color Palette</h3>
+			<!--  The colors you choose for a website are one of the most important decisions you will make. Follow the instructions on the activity in iLearn then return and replace the color codes below with the hex color codes (the 6 digit numbers that show at the bottom of each color) for the colors you have chosen below.  You should have at least 2 colors but do not have to fill in all 4 if you do not need them.  -->
+
+			<!-- Copy and paste the URL to your finished palette below Make sure to paste it into both spots -->
+			Palette URL:
+			<a
+				href="https://coolors.co/396e94-e7c24f-a43312-381d2a-aabd8c"
+				target="_blank"
+				>https://coolors.co/944d89-753d70-6b7fd7-bcedf6-ddfbd2</a
+			>
+
+			<table class="colors">
+				<tbody>
+					<tr>
+						<th>Primary</th>
+						<th>Secondary</th>
+						<th>Accent 1</th>
+						<th>Accent 2</th>
+					</tr>
+					<!-- Replace the numbers in the boxes below with your hex color codes. Then switch to the site-plan.css file and change your colors there as well. -->
+					<tr>
+						<td class="primary">[#944D89]</td>
+						<td class="secondary">[#BCEDF6]</td>
+						<td class="accent1">[#6B7FD7]</td>
+						<td class="accent2"></td>
+					</tr>
+				</tbody>
+			</table>
+
+			
+
+			<h3>Pseudocode for your project</h3>
+
+			<p>
+                Display array of crochet project cards<br>
+                Display number of total projects being shown<br>
+                Display count of projects completed
+            </p>
+            <p>
+                WHEN user selects crochet type<br>
+                -Filter projects by selected type<br>
+                -Refresh displayed project cards
+            </p>
+            <p>
+                WHEN use enters text in search bar <br>
+                -Filter projects by matching project names
+                -Refresh displayed project cards
+            </p>
+            <p>
+                WHEN user clicks "Mark Complete" <br>
+                -Change project status to completed <br>
+                -Update project card appearance to reflect completion <br>
+                -Recalculate completion counter
+            </p>
+            <p>
+                WHEN user clicks "Favorite" <br>
+                -Toggle favorite status <br>
+                -Update favorite indicator on card
+            </p>
+            <p>
+                IF no projects match filters search <br>
+                -Display "no projects found" message
+            </p>
+            
+
+			<h3>Wireframes</h3>
+            <p>I fed figma AI my specifications and color palette, and this is what it gave me. That's why the images are unrelated to crochet projects - the project will contain actual crochet projects and pictures.</p>
+            <img src="images/wireframe-pg1.png" alt="wireframe part 1">
+            <img src="images/wireframe-pg2.png" alt="wireframe part 2">
+            <img src="images/wireframe-pg3.png" alt="wireframe part 3">
+
+		</main>
+	</body>
+</html>
