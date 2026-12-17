@@ -1,0 +1,53 @@
+label {
+    display: block;
+}
+header {
+    border-bottom: 2px solid #ddd;
+}
+
+header h1 {
+    display: inline;
+    font-size: 1em;
+    
+    
+}
+.dashboard {
+    display: flex;
+    justify-content: space-between;
+}
+.stat-card {
+    border: 2px solid #ddd;
+    border-radius: 12px;
+    background: white;
+    margin: 1rem;
+    width: 33%;
+    padding: 10px;
+}
+.project-image img {
+    max-width: 100%;
+    display: block;
+    height: 160px;
+}
+
+.project-card {
+    max-width: 320px;
+    border: 2px solid #ddd;
+    border-radius: 12px;
+    background: white;
+    overflow: hidden;
+    margin: 1rem;
+}
+.project-details {
+    padding: 1rem;
+}
+.project-details h2 {
+    font-size: .9em;
+}
+.complete-button {
+    width: 100%;
+    padding: .6rem;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    background: white;
+    color: #944D89;
+}
